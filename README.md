@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Marcos López De Castro!
 
 💻**Currently**, working as **AI Researcher** at DATAI (Institute of Data Science and Artificial Intelligence, Navarra, Spain).
-🎓I'm also **PhD candidate in the Applied Engineering program** at TECNUN School of Engineering, University of Navarra, under the supervision of Rubén Armañanzas.
+🎓I'm also **PhD by the Applied Engineering program** of TECNUN School of Engineering, University of Navarra.
 
 
-🧬 **My main area of research** is distribution-free uncertainty quantification in machine learning models and knowledge discovery. I extensively work with Conformal Prediction applied (but not limited) to biomedical domains (such as scRNA-seq) and feature selection algorithms. 
+🧬 **My main area of research** is distribution-free uncertainty quantification in AI models and knowledge discovery. I extensively work with Conformal Prediction applied (but not limited) to biomedical domains (such as scRNA-seq) and feature selection algorithms. 
 🎓 During late 2025, I was a **Visiting Scientist** at Ghent University doing a predoctoral research stay under the supervision of Prof. Yvan Saeys.
 💻 I worked as a **Research Technician** at BCAM (Basque Center for Applied Mathematics), focusing on data analysis of stochastic processes and AI-based remote sensing data. I am also a Lecturer in Applied Data Science and Python at the University of Navarra.
 🌐 **You can find my academic work and connect with me here:** 
